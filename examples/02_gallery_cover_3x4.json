@@ -1,0 +1,14 @@
+{
+  "type": "gallery_cover",
+  "ratio": "3:4",
+  "brand_mark": "LABULAKA",
+  "sculpture": "isometric_stack",
+  "sculpture_labels": {
+    "layer_1": "01 · PURE SPEC",
+    "layer_2": "02 · AURA FOCUS",
+    "layer_3": "03 · SAFE ZONE",
+    "layer_4": "04 · ARCHIVAL OUT"
+  },
+  "title": "Zero Slop",
+  "subtitle": "EDITORIAL ARCHITECTURE FOR TECHNICAL VISUALS"
+}

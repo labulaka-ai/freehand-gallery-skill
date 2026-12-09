@@ -1,0 +1,3 @@
+# Optional: only required for direct PNG export via headless Chromium.
+# Pure HTML/SVG export works with Python 3.9+ standard library and zero dependencies.
+playwright>=1.40.0

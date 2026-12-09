@@ -1,0 +1,42 @@
+{
+  "type": "freehand_bars",
+  "ratio": "16:9",
+  "kicker": "MULTI-PANEL BENCHMARK · PURE-WHITE FREEHAND",
+  "title": "One Focal Gradient Per Metric Panel",
+  "subtitle": "Warm muted gray for baselines, single sunset-aura gradient for the winner",
+  "badge": "3-Panel Layout",
+  "panels": [
+    {
+      "title": "Highest Accuracy",
+      "subtitle": "Pass rate across 200 tasks (%)",
+      "items": [
+        {"label": "Skill A", "value": 84.2, "display": "84.2", "hero": true},
+        {"label": "Base B", "value": 71.5, "display": "71.5"},
+        {"label": "Base C", "value": 68.0, "display": "68.0"},
+        {"label": "Base D", "value": 64.8, "display": "64.8"}
+      ]
+    },
+    {
+      "title": "Lowest Cost",
+      "subtitle": "Mean USD per 100 runs",
+      "items": [
+        {"label": "Skill A", "value": 1.85, "display": "$1.85", "hero": true},
+        {"label": "Base B", "value": 4.90, "display": "$4.90"},
+        {"label": "Base C", "value": 3.40, "display": "$3.40"},
+        {"label": "Base D", "value": 7.20, "display": "$7.20"}
+      ]
+    },
+    {
+      "title": "Fastest Render",
+      "subtitle": "Median wall time (seconds)",
+      "items": [
+        {"label": "Skill A", "value": 1.4, "display": "1.4s", "hero": true},
+        {"label": "Base B", "value": 4.2, "display": "4.2s"},
+        {"label": "Base C", "value": 3.6, "display": "3.6s"},
+        {"label": "Base D", "value": 5.1, "display": "5.1s"}
+      ]
+    }
+  ],
+  "footer_left": "Synthetic demo values for layout illustration · freehand-gallery-skill",
+  "footer_right": "Labulaka · MIT License"
+}

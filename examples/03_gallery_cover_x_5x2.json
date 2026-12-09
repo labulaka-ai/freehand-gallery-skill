@@ -1,0 +1,17 @@
+{
+  "type": "gallery_cover",
+  "ratio": "5:2",
+  "brand_mark": "LABULAKA",
+  "sculpture": "isometric_bypass",
+  "sculpture_labels": {
+    "left_top": "COMPUTE DIE",
+    "left_sub": "LOCAL AGENT CONTEXT",
+    "mid_top": "NEON CLUTTER BYPASSED",
+    "hop_1": "JSON",
+    "hop_2": "SKILL",
+    "hop_3": "PNG",
+    "mid_caption": "X MOBILE SAFE ZONE · 14%-86%",
+    "right_top": "GALLERY OUTPUT",
+    "right_sub": "ZERO MOBILE CLIPPING"
+  }
+}
